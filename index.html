@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Password Generator</h1>
+            
+            <div class="input-group">
+                <label for="passwordLength">Password Length:</label>
+                <div class="length-input-wrapper">
+                    <input 
+                        type="range" 
+                        id="lengthSlider" 
+                        min="4" 
+                        max="128" 
+                        value="12"
+                        class="slider"
+                    >
+                    <input 
+                        type="number" 
+                        id="passwordLength" 
+                        min="4" 
+                        max="128" 
+                        value="12"
+                        class="length-input"
+                    >
+                </div>
+                <p class="length-info">Length: <span id="lengthDisplay">12</span></p>
+            </div>
+
+            <div class="options-group">
+                <h3>Character Options</h3>
+                
+                <div class="option">
+                    <input 
+                        type="checkbox" 
+                        id="uppercase" 
+                        checked
+                    >
+                    <label for="uppercase">Uppercase Letters (A-Z)</label>
+                </div>
+
+                <div class="option">
+                    <input 
+                        type="checkbox" 
+                        id="lowercase" 
+                        checked
+                    >
+                    <label for="lowercase">Lowercase Letters (a-z)</label>
+                </div>
+
+                <div class="option">
+                    <input 
+                        type="checkbox" 
+                        id="numbers" 
+                        checked
+                    >
+                    <label for="numbers">Numbers (0-9)</label>
+                </div>
+
+                <div class="option">
+                    <input 
+                        type="checkbox" 
+                        id="special" 
+                        checked
+                    >
+                    <label for="special">Special Characters (!@#$%^&*)</label>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button id="generateBtn" class="btn btn-primary">Generate Password</button>
+                <button id="copyBtn" class="btn btn-secondary" disabled>Copy to Clipboard</button>
+            </div>
+
+            <div class="password-display">
+                <div class="password-box">
+                    <p id="generatedPassword">Click "Generate Password" to start</p>
+                </div>
+            </div>
+
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
